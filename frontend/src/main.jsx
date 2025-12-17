@@ -1,0 +1,1 @@
+console.log('AI Mascot Presenter Frontend Loaded');
